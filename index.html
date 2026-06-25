@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Character encoding and responsive viewport -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Name | Cloud Engineer Portfolio</title>
+    <!-- Link to the stylesheet you'll create in the next step -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Fixed navigation bar -->
+    <header class="header">
+        <nav class="nav">
+            <a href="#" class="nav-logo">CloudPortfolio</a>
+            <ul class="nav-links">
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <!-- Hamburger menu button for mobile screens -->
+            <button class="nav-toggle" aria-label="Toggle navigation">
+                <span class="hamburger"></span>
+            </button>
+        </nav>
+    </header>
+        <!-- Main content area -->
+    <main>
+        <!-- Hero introduction section -->
+        <section class="hero">
+            <div class="hero-content">
+                <h1>Hi, I'm <span class="highlight">Your Name</span></h1>
+                <p class="hero-subtitle">Cloud Engineer | AWS | Azure | Terraform</p>
+                <p class="hero-description">I build and manage scalable, secure cloud infrastructure. Explore my projects below.</p>
+                <a href="#projects" class="btn">View My Projects</a>
+            </div>
+        </section>
+                <!-- Projects showcase section -->
+        <section id="projects" class="projects">
+            <h2 class="section-title">Cloud Projects</h2>
+            <div class="projects-grid">
+                <!-- Project card 1 -->
+                <div class="project-card">
+                    <div class="project-icon">&#9729;</div>
+                    <h3>AWS VPC Network</h3>
+                    <p>Designed a multi-tier VPC with public and private subnets, NAT gateways, and security groups for a web application.</p>
+                    <div class="project-tags">
+                        <span class="tag">AWS</span>
+                        <span class="tag">VPC</span>
+                        <span class="tag">Networking</span>
+                    </div>
+                </div>
+                <!-- Project card 2 -->
+                <div class="project-card">
+                    <div class="project-icon">&#9881;</div>
+                    <h3>CI/CD Pipeline</h3>
+                    <p>Built an automated deployment pipeline using infrastructure as code to provision and update cloud resources on every commit.</p>
+                    <div class="project-tags">
+                        <span class="tag">Terraform</span>
+                        <span class="tag">GitHub Actions</span>
+                        <span class="tag">IaC</span>
+                    </div>
+                </div>
+                <!-- Project card 3 -->
+                <div class="project-card">
+                    <div class="project-icon">&#128202;</div>
+                    <h3>Cloud Monitoring Dashboard</h3>
+                    <p>Set up centralized logging and monitoring with custom dashboards and automated alerting for production workloads.</p>
+                    <div class="project-tags">
+                        <span class="tag">CloudWatch</span>
+                        <span class="tag">Lambda</span>
+                        <span class="tag">SNS</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+                <!-- Skills and certifications section -->
+        <section id="skills" class="skills">
+            <h2 class="section-title">Skills &amp; Certifications</h2>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <h3>Cloud Platforms</h3>
+                    <ul>
+                        <li>Amazon Web Services (AWS)</li>
+                        <li>Microsoft Azure</li>
+                        <li>Google Cloud Platform</li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <h3>DevOps &amp; IaC</h3>
+                    <ul>
+                        <li>Terraform</li>
+                        <li>Docker</li>
+                        <li>GitHub Actions</li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <h3>Networking &amp; Security</h3>
+                    <ul>
+                        <li>VPC / Subnets</li>
+                        <li>IAM &amp; Security Groups</li>
+                        <li>DNS &amp; Load Balancing</li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <h3>Certifications</h3>
+                    <ul>
+                        <li>AWS Solutions Architect</li>
+                        <li>AWS Cloud Practitioner</li>
+                        <li>HashiCorp Terraform Associate</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+        
+                <!-- Contact section -->
+        <section id="contact" class="contact">
+            <h2 class="section-title">Get In Touch</h2>
+            <p class="contact-description">Interested in working together or have a question? Reach out through any of the channels below.</p>
+            <div class="contact-links">
+                <a href="mailto:your-email@example.com" class="contact-link">Email</a>
+                <a href="https://linkedin.com/in/your-profile" class="contact-link" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                <a href="https://github.com/your-username" class="contact-link" target="_blank" rel="noopener noreferrer">GitHub</a>
+            </div>
+        </section>
+    </main>
+
+    <!-- Page footer -->
+    <footer class="footer">
+        <p>Built by Your Name | Cloud Engineer Portfolio</p>
+    </footer>
+
+    <!-- JavaScript file for interactivity -->
+    <script src="script.js"></script>
+    </main>
+</body>
+</html>

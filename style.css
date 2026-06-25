@@ -1,0 +1,381 @@
+/* Define your color palette and font as reusable variables */
+:root {
+    --color-primary: #0f4c75;
+    --color-secondary: #1b9aaa;
+    --color-accent: #3282b8;
+    --color-bg: #ffffff;
+    --color-bg-alt: #f4f9fc;
+    --color-text: #1a1a2e;
+    --color-text-light: #555555;
+    --color-border: #e0e0e0;
+    --font-main: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Remove default browser spacing so layout starts clean */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Enable smooth scrolling for anchor links */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Set the base font, text color, and background for the entire page */
+body {
+    font-family: var(--font-main);
+    color: var(--color-text);
+    background-color: var(--color-bg);
+    line-height: 1.6;
+}
+/* Header - stays fixed at the top of the page */
+.header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background-color: var(--color-bg);
+    border-bottom: 1px solid var(--color-border);
+    z-index: 100;
+}
+
+/* Nav - spreads logo and links across the header */
+.nav {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 1rem 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nav-logo {
+    font-size: 1.4rem;
+    font-weight: 700;
+    color: var(--color-primary);
+    text-decoration: none;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 2rem;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: var(--color-text);
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+.nav-links a:hover {
+    color: var(--color-secondary);
+}
+
+/* Hidden by default - shown on mobile via media query */
+.nav-toggle {
+    display: none;
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 0.5rem;
+}
+/* Hero - full-height landing section with gradient background */
+.hero {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 6rem 2rem 4rem;
+    background: linear-gradient(135deg, var(--color-bg-alt) 0%, var(--color-bg) 100%);
+}
+
+.hero-content {
+    max-width: 700px;
+}
+
+.hero h1 {
+    font-size: 2.8rem;
+    margin-bottom: 1rem;
+    color: var(--color-text);
+}
+
+.highlight {
+    color: var(--color-secondary);
+}
+
+.hero-subtitle {
+    font-size: 1.3rem;
+    color: var(--color-accent);
+    margin-bottom: 1rem;
+    font-weight: 600;
+}
+
+.hero-description {
+    font-size: 1.1rem;
+    color: var(--color-text-light);
+    margin-bottom: 2rem;
+}
+
+/* Call-to-action button */
+.btn {
+    display: inline-block;
+    padding: 0.8rem 2rem;
+    background-color: var(--color-primary);
+    color: #ffffff;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: 600;
+    transition: background-color 0.3s;
+}
+
+.btn:hover {
+    background-color: var(--color-accent);
+}
+
+/* Shared heading style for all sections */
+.section-title {
+    font-size: 2rem;
+    text-align: center;
+    margin-bottom: 2.5rem;
+    color: var(--color-primary);
+}
+
+/* Projects section */
+.projects {
+    padding: 5rem 2rem;
+    background-color: var(--color-bg);
+}
+
+/* Responsive grid that auto-wraps cards based on available space */
+.projects-grid {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+}
+
+/* Each card lifts up on hover for a subtle interactive feel */
+.project-card {
+    background-color: var(--color-bg-alt);
+    border: 1px solid var(--color-border);
+    border-radius: 10px;
+    padding: 2rem;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.project-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+.project-icon {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+}
+
+.project-card h3 {
+    font-size: 1.3rem;
+    margin-bottom: 0.8rem;
+    color: var(--color-primary);
+}
+
+.project-card p {
+    color: var(--color-text-light);
+    margin-bottom: 1.2rem;
+    font-size: 0.95rem;
+}
+
+/* Flex container for pill-shaped tech stack badges */
+.project-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+}
+
+.tag {
+    background-color: var(--color-primary);
+    color: #ffffff;
+    padding: 0.3rem 0.8rem;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    font-weight: 500;
+}
+
+/* Skills section with alternating background */
+.skills {
+    padding: 5rem 2rem;
+    background-color: var(--color-bg-alt);
+}
+
+/* Narrower columns than projects grid to fit four categories */
+.skills-grid {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 2rem;
+}
+
+.skill-category {
+    background-color: var(--color-bg);
+    border: 1px solid var(--color-border);
+    border-radius: 10px;
+    padding: 1.5rem;
+}
+
+.skill-category h3 {
+    font-size: 1.1rem;
+    margin-bottom: 1rem;
+    color: var(--color-secondary);
+}
+
+.skill-category ul {
+    list-style: none;
+}
+
+.skill-category li {
+    padding: 0.4rem 0;
+    color: var(--color-text-light);
+    font-size: 0.95rem;
+}
+
+/* Add a checkmark before each skill item */
+.skill-category li::before {
+    content: '\2713 ';
+    color: var(--color-secondary);
+    font-weight: 700;
+    margin-right: 0.5rem;
+}
+
+/* Contact section - centered text with outlined link buttons */
+.contact {
+    padding: 5rem 2rem;
+    text-align: center;
+    background-color: var(--color-bg);
+}
+
+.contact-description {
+    color: var(--color-text-light);
+    max-width: 600px;
+    margin: 0 auto 2rem;
+    font-size: 1.05rem;
+}
+
+.contact-links {
+    display: flex;
+    justify-content: center;
+    gap: 1.5rem;
+    flex-wrap: wrap;
+}
+
+/* Outlined buttons that fill with color on hover */
+.contact-link {
+    display: inline-block;
+    padding: 0.7rem 1.8rem;
+    border: 2px solid var(--color-primary);
+    color: var(--color-primary);
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: 600;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.contact-link:hover {
+    background-color: var(--color-primary);
+    color: #ffffff;
+}
+
+/* Footer */
+.footer {
+    text-align: center;
+    padding: 2rem;
+    background-color: var(--color-primary);
+    color: #ffffff;
+    font-size: 0.9rem;
+}
+
+/* Three-line hamburger icon built with CSS */
+.hamburger {
+    display: block;
+    width: 24px;
+    height: 2px;
+    background-color: var(--color-text);
+    position: relative;
+}
+
+.hamburger::before,
+.hamburger::after {
+    content: '';
+    position: absolute;
+    width: 24px;
+    height: 2px;
+    background-color: var(--color-text);
+    left: 0;
+}
+
+.hamburger::before {
+    top: -7px;
+}
+
+.hamburger::after {
+    top: 7px;
+}
+
+/* Responsive - tablet and mobile (768px and below) */
+@media (max-width: 768px) {
+    /* Show the hamburger button on small screens */
+    .nav-toggle {
+        display: block;
+    }
+
+    /* Hide nav links by default, show as vertical list when active */
+    .nav-links {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background-color: var(--color-bg);
+        flex-direction: column;
+        padding: 1rem 2rem;
+        gap: 1rem;
+        border-bottom: 1px solid var(--color-border);
+    }
+
+    /* JavaScript will toggle this class to show/hide the menu */
+    .nav-links.active {
+        display: flex;
+    }
+
+    .hero h1 {
+        font-size: 2rem;
+    }
+
+    .hero-subtitle {
+        font-size: 1.1rem;
+    }
+
+    /* Stack project cards in a single column */
+    .projects-grid {
+        grid-template-columns: 1fr;
+    }
+
+    /* Two-column skills grid on tablets */
+    .skills-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+/* Extra small screens (480px and below) */
+@media (max-width: 480px) {
+    /* Single column skills grid on phones */
+    .skills-grid {
+        grid-template-columns: 1fr;
+    }
+}
